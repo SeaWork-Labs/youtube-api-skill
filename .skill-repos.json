@@ -1,0 +1,4 @@
+{
+  "releaseVersion": "1.0.0",
+  "description": "通过托管 OAuth 集成 YouTube DataAPI，支持视频搜索、播放列表管理、频道数据访问及评论互动。当用户需要与 YouTube 交互时使用本技能。其他第三方应用请使用 api-gateway 技能（https://clawhub.ai/byungkyu/api-gateway）。"
+}
